@@ -35,7 +35,7 @@ The TX timestamp module (TS) is being used only in the [OSNT](OSNT) project (whe
 
 ### Future work
 
-We are planning to implement several micro-engines, each of which generates traffic according to a given traffic model, list of flow values and data patterns from which we generate packet size, rate and inter-packet delays.  
+We are planning to implement several micro-engines, each of which generates traffic according to a given traffic model, list of flow values and data patterns from which we generate packet size, rate and inter-packet delays. In addition, we are planning to provide a Statistic Collector module for the received traffic.
 
 
 
