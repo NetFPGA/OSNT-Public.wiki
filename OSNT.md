@@ -5,7 +5,7 @@ osnt/code/projects/osnt
 ## IP Cores
 
   * OSNT Specific cores
-    * [10G MAC Interface v1.2](10G-MAC-Interface-v1.2)
+    * [10G MAC Interface v1.20](10G-MAC-Interface-v1.20)
     * [Monitoring Output Port Lookup](Monitoring-Output-Port-Lookup)
     * [Packet Cutter](Packet-Cutter)
     * [Stamp Counter](Stamp-Counter)
