@@ -15,13 +15,14 @@ The **sample_traces** directory provides different lenght one-packet PCAP traces
 
 The **tools** directory is organized as follow:
 
-    `-- projects
-    |-- osnt
-    |  |-- hw  
-    |  `-- sw  
-    |-- osnt_generator  
-    |  |-- hw  
-    |  `-- sw  
+
+    `-- tools
+    |-- osnt_generator
+    |  |-- apps  
+    |  `-- cli  
+    |-- osnt_monitor  
+    |  |-- apps  
+    |  `-- cli  
     |-- osnt_monitor  
     |  |-- doc  
     |  |-- hw  
