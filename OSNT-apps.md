@@ -15,13 +15,17 @@ The **sample_traces** directory provides different lenght one-packet PCAP traces
 
 The **tools** directory is organized as follow:
 
-|-- tools
-    |-- osnt_generator
-    |  |-- apps  
-    |  `-- cli  
+    `-- projects
+    |-- osnt
+    |  |-- hw  
+    |  `-- sw  
+    |-- osnt_generator  
+    |  |-- hw  
+    |  `-- sw  
     |-- osnt_monitor  
-    |  |-- apps  
-    |  `-- cli  
+    |  |-- doc  
+    |  |-- hw  
+    |  `-- sw
 
 Currently, we do not provide any official app for the OSNT Generator project. The system can be entirely run through the provided GUI. As for the OSNT Monitor project, we provide and app that is used to cooperate with the osnt_driver and dump received packets into pcapng/pcap files. This app reads from the ring buffer, updates the buffer header addresses and write the packets into pcap files.
 The CLIs are being used for configuration. As for the generation side, the CLI can be used to enable the HW TX Timestamp Feature ([10G MAC Interface v1.20](10G-MAC-Interface-v1.20)), while for the monitoring side to set up HW Filtering Rules, Enable GPS correction, etc.. .
