@@ -16,7 +16,7 @@ pcore (HW)
 
 ## Location
 
-lib/hw/osnt/pcores/nf10_10g_interface_v1_11_a/
+lib/hw/osnt/pcores/osnt_10g_interface_v1_11_a/
 
 ## Interface Types
 
