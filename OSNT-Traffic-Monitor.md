@@ -51,7 +51,7 @@ Providing an accurate timestamp to (incoming) packets is a critical objective of
 
 The OSNT Traffic Monitor can be configured to accept a pulse-per-second (PPS) signal such as that derived from a GPS receiver. The system expects to find such a signal on the GPIO pin **AU19** (refer to the NetFPGA-10G schematic to see where is the exact location).<br><br>
 **MAKE SURE** that the voltage level coming from the GPS is 3.3 Volt.<br><br>
-GPS correction can be enabled from the monitoring CLI located in **~/OSNT/code/projects/osnt_monitor/sw/host/cli** <br>
+GPS correction can be enabled from the monitoring CLI located in **~/OSNT/code/osnt_sw/apps/tools/osnt_monitor/cli** <br>
 Launch the app **osnt_mon** and then type "_help_" to get more information.
 
 
