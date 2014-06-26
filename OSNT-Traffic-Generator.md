@@ -31,7 +31,7 @@ osnt/code/projects/osnt_generator
 
 The OSNT traffic generator generates packets according to pre-loaded PCAP traces. Currently, the system allows to select only one trace per port and where required reproduce it in a continuous loop. The maximum trace dimension allowed strictly depends on the SRAM resources available on board. The system actually consists of four functional units: The Arbiter selects packets and forwards them at their departure time. The Delay Module (DM) and Rate Limiter (RL) control delay and rate for each flow. Finally, the packet is passed to the (10GbE) MAC which transmits it onto the wire.
 
-The TX timestamp module (TS) is being used only in the [OSNT](OSNT) project (where also the RX Timestamp feature is enabled).
+The _TX timestamp module (TS)_ is being used only in the [OSNT](OSNT) project (where also the RX Timestamp feature is enabled).
 
 ### Future work
 
