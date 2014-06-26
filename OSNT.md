@@ -33,5 +33,5 @@ osnt/code/projects/osnt
 ## Description
 
 This is the combination of the [OSNT Traffic Generator](OSNT Traffic Generator) and [OSNT Traffic Monitor](OSNT Traffic Monitor) features into single FPGA device and single card. Using high-precision timestamping of departing and arriving packets, we can perform full line-rate, per-flow characterization of a network (device) under test.
-**The software provided within each project can be also used for this one.**
+**The software provided within the aforementioned projects can be also used for this one.**
 
