@@ -26,12 +26,12 @@ Before you start using OSNT, please read the **Getting Started Guide**:
 
 **OSNT:**
 
-Hardware Projects
+Hardware Projects:
   * [OSNT Monitor](wiki/OSNT-Traffic-Monitor)
   * [OSNT Generator](wiki/OSNT-Traffic-Generator)
   * [OSNT](wiki/OSNT)
 
-Software
+Provided Software:
   * [Monitor GUI](wiki/OSNT-Monitor-GUI)
   * [Monitor Capture](wiki/OSNT-Monitor-Packet-Dumper)
   * [Traffic Generator GUI](wiki/OSNT-Generator-GUI)
