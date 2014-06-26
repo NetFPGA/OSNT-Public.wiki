@@ -15,7 +15,7 @@ The **sample_traces** directory provides different lenght one-packet PCAP traces
 
 The **tools** directory is organized as follow:
 
-   `-- tools
+|-- tools
     |-- osnt_generator
     |  |-- apps  
     |  `-- cli  
