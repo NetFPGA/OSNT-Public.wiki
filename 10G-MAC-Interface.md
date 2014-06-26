@@ -1,6 +1,6 @@
 ## Name
 
-nf10_10g_interface
+osnt_10g_interface
 
 ## Version
 
