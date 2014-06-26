@@ -19,7 +19,7 @@ osnt/code/projects/osnt
     * [Input Arbiter](https://github.com/NetFPGA/NetFPGA-public/wiki/Input-Arbiter)
     * [BRAM Output Queues](https://github.com/NetFPGA/NetFPGA-10G-live/wiki/BRAM-Output-Queues)
     * [NIC Output Port Lookup](https://github.com/NetFPGA/NetFPGA-public/wiki/NIC%20Output%20Port%20Lookup)
-    * Xilinx AXI Peripheral
+  * Xilinx AXI Peripheral
     * [axi_interconnect](http://www.xilinx.com/support/documentation/ip_documentation/ds768_axi_interconnect.pdf)
   * Microblaze Subsystem
     * [MicroBlaze](http://www.xilinx.com/tools/microblaze.htm)
