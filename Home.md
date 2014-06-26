@@ -32,7 +32,5 @@ Hardware Projects:
   * [OSNT](wiki/OSNT)
 
 Provided Software:
-  * [Monitor GUI](wiki/OSNT-Monitor-GUI)
-  * [Monitor Capture](wiki/OSNT-Monitor-Packet-Dumper)
-  * [Traffic Generator GUI](wiki/OSNT-Generator-GUI)
-  * [Driver Information](wiki/OSNT-Driver)
+  * [OSNT applications](wiki/OSNT-apps)
+  * [OSNT Driver](wiki/OSNT-Driver)
