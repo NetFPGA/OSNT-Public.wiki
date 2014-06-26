@@ -29,9 +29,9 @@ osnt/code/projects/osnt_generator
 
 ![](osnt-tg-arch.jpg)
 
-The OSNT traffic generator generates packets and then analyses their statistics upon return, as illustrated in architecture diagram, below. It consists of several micro-engines (_as of now only PCAP engine is implemented_), each of which generates traffic according to a given traffic model, list of flow values and data patterns from which we generate packet size, rate and inter-packet delays.  The traffic generator consists of five functional units: The Arbiter selects packets and forwards them at their departure time. The Delay Module (DM) and Rate Limiter (RL) control delay and rate for each flow, before passing packets to the Timestamping (TS) module. Finally, the packet is passed to the (10GbE) MAC which transmits it onto the wire.
+The OSNT traffic generator generates packets according to pre-loaded PCAP traces. It consists of four functional units: The Arbiter selects packets and forwards them at their departure time. The Delay Module (DM) and Rate Limiter (RL) control delay and rate for each flow. Finally, the packet is passed to the (10GbE) MAC which transmits it onto the wire.
 
-The traffic generator also receives incoming packets and produce port- and flow-level statistics. Received packets enter the system through a MAC, and are aggregated through a round-robin input arbiter, before arriving at the statistics collection module. This feature is not yet implemented and, currently, all incoming packets are relayed to the host software, where the statistics are calculated offline.
+
 
 
 
