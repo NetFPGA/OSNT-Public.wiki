@@ -26,7 +26,7 @@ Before you start using OSNT, please read the **Getting Started Guide**:
 
 **OSNT:**
 
-Hardware
+Hardware Projects
   * [OSNT Monitor](wiki/OSNT-Traffic-Monitor)
   * [OSNT Generator](wiki/OSNT-Traffic-Generator)
   * [OSNT](wiki/OSNT)
