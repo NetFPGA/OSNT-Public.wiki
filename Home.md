@@ -33,4 +33,4 @@ Hardware Projects:
 
 Provided Software:
   * [OSNT applications](wiki/OSNT-apps)
-  * [OSNT Driver](wiki/OSNT-Driver)
+  * [OSNT driver](wiki/OSNT-Driver)
