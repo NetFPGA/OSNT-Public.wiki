@@ -17,7 +17,7 @@ Before you start using OSNT, please read the **Getting Started Guide**:
 ***
 
 
-* Download the lastest version of the code: [OSNT release_1.0.0](https://github.com/NetFPGA/OSNT/archive/release_1.0.0.tar.gz)
+* Download the lastest version of the code: [OSNT release_1.5.0](https://github.com/NetFPGA/OSNT/archive/release_1.5.0.tar.gz)
 * Check the release notes here: [Release Notes](wiki/Release-Notes)
 
 ***
