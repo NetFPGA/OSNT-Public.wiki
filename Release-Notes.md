@@ -1,3 +1,14 @@
+## OSNT v1.5.0
+
+This is the second release in the series of releases for the OSNT community. It has the following new features:
+
+  * OSNT project able to generate packets with the transmission timestamp
+  * OSNT software code reorganization
+
+
+***
+
+
 ## OSNT v1.0.0
 
 This is the first release of the OSNT project. It includes following features:
