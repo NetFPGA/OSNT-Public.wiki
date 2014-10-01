@@ -1,4 +1,4 @@
-## OSNT v1.5.0
+## [OSNT v1.5.0](https://github.com/NetFPGA/OSNT/archive/release_1.5.0.tar.gz)
 
 This is the second release in the series of releases for the OSNT community. It has the following new features:
 
@@ -9,7 +9,8 @@ This is the second release in the series of releases for the OSNT community. It 
 ***
 
 
-## OSNT v1.0.0
+## [OSNT v1.0.0](https://github.com/NetFPGA/OSNT/archive/release_1.0.0.tar.gz)
+
 
 This is the first release of the OSNT project. It includes following features:
 
