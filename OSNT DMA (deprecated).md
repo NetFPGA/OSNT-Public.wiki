@@ -1,3 +1,8 @@
+**BE AWARE this page is valid ONLY for OSNT releases 1.0.0 and 1.5.0**
+
+
+***
+
 ## Name
 
 osnt_dma
