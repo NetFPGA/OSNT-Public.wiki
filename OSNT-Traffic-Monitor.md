@@ -9,12 +9,12 @@ osnt/code/projects/osnt_monitor
     * [Monitoring Output Port Lookup](Monitoring-Output-Port-Lookup)
     * [Packet Cutter](Packet-Cutter)
     * [Stamp Counter](Stamp-Counter)
-    * [DMA](OSNT-DMA)
   * NetFPGA-10G Specific cores
+    * [DMA](DMA-v2.00)
     * [MDIO Engine](https://github.com/NetFPGA/NetFPGA-public/wiki/MDIO-Engine)
     * [Input Arbiter](https://github.com/NetFPGA/NetFPGA-public/wiki/Input-Arbiter)
     * [BRAM Output Queues](https://github.com/NetFPGA/NetFPGA-10G-live/wiki/BRAM-Output-Queues)
-  * Xilinx AXI Peripheral
+    * Xilinx AXI Peripheral
     * [axi_interconnect](http://www.xilinx.com/support/documentation/ip_documentation/ds768_axi_interconnect.pdf)
   * Microblaze Subsystem
     * [MicroBlaze](http://www.xilinx.com/tools/microblaze.htm)
