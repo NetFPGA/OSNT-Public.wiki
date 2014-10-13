@@ -25,7 +25,8 @@ The **tools** directory is organized as follow:
     |  `-- cli  
 
 
-Currently, we do not provide any official app for the OSNT Generator project. The system can be entirely run through the provided GUI. As for the OSNT Monitor project, we provide and app that is used to cooperate with the osnt_driver and dump received packets into pcapng/pcap files. This app reads from the ring buffer, updates the buffer header addresses and write the packets into pcap files.
+Currently, we do not provide any official app for the OSNT Generator project. The system can be entirely run through the provided GUI. 
+As for the OSNT Monitor project, the user app may vary depending on the used OSNT version. A user application able to dump received packets into pcap/pcapng files has been provided up to **OSNT version 1.5**. From **OSNT version 2.0**, the user space application does not provide pcap/pcapng support. 
 The CLIs are being used for configuration. As for the generation side, the CLI can be used to enable the HW TX Timestamp Feature ([10G MAC Interface v1.20](10G-MAC-Interface-v1.20)), while for the monitoring side to set up HW Filtering Rules, Enable GPS correction, etc.. .
 
 **N.B.** The TX Timestamp Feature can be **ONLY** used in the OSNT project (it will **NOT** work if the OSNT Generator bitfile is loaded).
