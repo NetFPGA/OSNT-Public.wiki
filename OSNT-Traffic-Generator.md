@@ -9,8 +9,8 @@ osnt/code/projects/osnt_generator
     * [Inter Packet Delay](Inter-Packet-Delay)
     * [Rate Limiter](Rate-Limiter)
     * [Extract Metadata](Extract-Metadata)
-    * [DMA](OSNT-DMA)
   * NetFPGA-10G Specific cores
+    * [DMA](DMA-v2.00)
     * [10G MAC Interface](https://github.com/NetFPGA/NetFPGA-public/wiki/10G-MAC-Interface)
     * [MDIO Engine](https://github.com/NetFPGA/NetFPGA-public/wiki/MDIO-Engine)
     * [Input Arbiter](https://github.com/NetFPGA/NetFPGA-public/wiki/Input-Arbiter)
