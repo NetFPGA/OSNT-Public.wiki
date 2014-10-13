@@ -13,8 +13,8 @@ osnt/code/projects/osnt
     * [Inter Packet Delay](Inter-Packet-Delay)
     * [Rate Limiter](Rate-Limiter)
     * [Extract Metadata](Extract-Metadata)
-    * [DMA](OSNT-DMA)
   * NetFPGA-10G Specific cores
+    * [DMA](DMA-v2.00)
     * [MDIO Engine](https://github.com/NetFPGA/NetFPGA-public/wiki/MDIO-Engine)
     * [Input Arbiter](https://github.com/NetFPGA/NetFPGA-public/wiki/Input-Arbiter)
     * [BRAM Output Queues](https://github.com/NetFPGA/NetFPGA-10G-live/wiki/BRAM-Output-Queues)
