@@ -41,8 +41,16 @@ Port 0 (the one nearest to the PCI-e) and Port 1 are set as 1G interfaces, while
 Once you download the bitfile located in _osnt/code/projects/osnt_dualspeed/bitfiles/_ you need also to program the interfaces correctly.
 To do so, please use the application **ael2005_conf** located in _osnt/code/osnt_sw/apps/utilities/interface_init_ and follow the instructions to set Port0 and Port1 in 1G mode, while Port2 and Port3 in 10G mode.
 
-## IMPORTANT INFORMATIONS
-To enable the TX Timestamp feature please, check: [1G MAC Interface v1.20](1G-MAC-Interface-v1.20)
+## Enabling the TX Timestamp Feauture:
+Enabling the TX TIMESTAMP feature can be done from the Generator CLI located in _~/OSNT/code/osnt_sw/apps/tools/osnt_generator/cli_dualspeed_ .
+Once enabled, part of the packet data to be transmitted is being overwritten with the following information:
+* **Static Signature:** 0xdeadbeef
+* **Packet counter** (32 bit)
+* **TX Timestamp** (64 bit)
+
+The system inserts the information at the requested offset (The value provided in the TX Timestamp offset register is multiplied by 32 to select the exact location in the packets in terms of bit)
+
+
 
 
 
