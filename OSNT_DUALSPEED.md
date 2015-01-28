@@ -51,6 +51,9 @@ Once enabled, part of the packet data to be transmitted is being overwritten wit
 The system inserts the information at the requested offset (The value provided in the TX Timestamp offset register is multiplied by 32 to select the exact location in the packets in terms of bit)
 
 
+## Important information
+The actual generation GUI (located in _osnt/code/osnt_sw/apps/osnt_gui_) can be used also for this project.
+Please, remember to **ENABLE** the rate limiter for **port0** and **port1** since they are 1G and not 10G as in the standard OSNT project).
 
 
 
