@@ -60,16 +60,6 @@ This pcore is a combination of Xilinx [XAUI](http://www.xilinx.com/products/ipce
 
 There is one additional AXI4-Stream bus for transmitting bad_frame signal provided by Xilinx 10G MAC. For more information about NetFPGA Standard IP Interfaces, please see [here](Standard-IP-Interfaces).
 
-**TX TIMESTAMP FEATURE:** Enabling the TX TIMESTAMP feature can be done from the Generator CLI located in _~/OSNT/code/osnt_sw/apps/tools/osnt_generator/cli_ .
-Once enabled, part of the packet data to be transmitted is being overwritten with the following information:
-* **Static Signature:** 0xdeadbeef
-* **Packet counter** (32 bit)
-* **TX Timestamp** (64 bit)
-
-The system inserts the information at the requested offset (The value provided in the TX Timestamp offset register is multiplied by 32 to select the exact location in the packets in terms of byte)
-
-
-
 
 
 ## **Licenses**
