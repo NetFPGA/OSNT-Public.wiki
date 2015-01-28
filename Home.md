@@ -30,6 +30,7 @@ Hardware Projects:
   * [OSNT Monitor](wiki/OSNT-Traffic-Monitor)
   * [OSNT Generator](wiki/OSNT-Traffic-Generator)
   * [OSNT](wiki/OSNT)
+  * [OSNT_DUALSPEED](wiki/OSNT_DUALSPEED)
 
 Provided Software:
   * [OSNT applications](wiki/OSNT-apps)
