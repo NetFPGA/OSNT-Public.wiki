@@ -14,7 +14,7 @@ To use the OSNT code base, your system needs to meet the NetFPGA-10G requirement
 
 ## Section 2 - Registering for the Beta Program
 
-Prior to accessing code we need people to [register](http://netfpga.org/10G_going_beta.html).  We do this to understand who is using NetFPGA/OSNT so please give as complete answers as you can. The better usage we can show the more support we can motivate sponsors to provide.
+Prior to accessing code we need people to [register](http://netfpga.org/site/#/10G_going_beta/).  We do this to understand who is using NetFPGA/OSNT so please give as complete answers as you can. The better usage we can show the more support we can motivate sponsors to provide.
 
 Feel free to explore the wiki; it is publicly readable. 
 
