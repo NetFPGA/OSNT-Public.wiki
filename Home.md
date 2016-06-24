@@ -1,6 +1,6 @@
-
-![](OSNT_LOGO.png)
-![](OSNT_LOGO.png)
+<p align="center">
+<img src="http://www.cl.cam.ac.uk/~ga288/old_website/images/OSNT_LOGO.png" width="45%" height="45%" > 
+</p>
 
 Welcome to OSNT Wiki!
 
