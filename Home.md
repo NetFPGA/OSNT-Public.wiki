@@ -1,37 +1,11 @@
-<p align="center">
-<img src="http://www.cl.cam.ac.uk/~ga288/old_website/images/OSNT_LOGO.png" width="45%" height="45%" > 
-</p>
+![](OSNT_LOGO.png)
 
+Welcome to OSNT Wiki!
 
-The Open Source Network Tester (OSNT) is a fully open-source traffic generator and capture system,  running on the NetFPGA-10G with 4×10Gbps SFP+ interfaces.
+OSNT is now available on [NetFPGA-10G](https://github.com/NetFPGA/NetFPGA-public/wiki/Home_NetFPGA-10G) and 
+[NetFPGA-SUME](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki)!
 
-With OSNT you will be able to generate and or capture all packet sizes and manipulate the bitrate from line-rate to few packets per second.
+Go to [OSNT NetFPGA-10G Home](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-10G-Home).
 
-OSNT implementation provides methods for scaling and coordinating multiple generator/capture systems and supports 6.25ns timestamp resolution with clock drift and phase coordination maintained by a GPS input.
+Go to [OSNT NetFPGA-SUME Home](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Home).
 
-
-Before you start using OSNT, please read the **Getting Started Guide**:
-[Getting Started Guide](wiki/Getting-Started-Guide)
-
-
-***
-
-
-* Download the lastest version of the code: [OSNT release_2.1.0](https://github.com/NetFPGA/OSNT/archive/release_2.1.0.tar.gz)
-* Check the release notes here: [Release Notes](wiki/Release-Notes)
-
-***
-
-
-
-**OSNT:**
-
-Hardware Projects:
-  * [OSNT Monitor](wiki/OSNT-Traffic-Monitor)
-  * [OSNT Generator](wiki/OSNT-Traffic-Generator)
-  * [OSNT](wiki/OSNT)
-  * [OSNT Dualspeed](wiki/OSNT_DUALSPEED)
-
-Provided Software:
-  * [OSNT applications](wiki/OSNT-apps)
-  * [OSNT driver](wiki/OSNT-Driver)

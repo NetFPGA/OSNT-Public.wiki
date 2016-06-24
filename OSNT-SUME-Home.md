@@ -1,3 +1,3 @@
-# _This page is under construction ! OSNT on SUME is comming..._
+# _This page is under construction ! OSNT-SUME is comming soon ^^..._
 
 ![](OSNT_LOGO.png)
