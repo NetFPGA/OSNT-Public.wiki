@@ -1,3 +1,5 @@
+
+![](OSNT_LOGO.png)
 ![](OSNT_LOGO.png)
 
 Welcome to OSNT Wiki!
