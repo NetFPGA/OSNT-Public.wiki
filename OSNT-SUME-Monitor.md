@@ -30,9 +30,7 @@ The OSNT traffic monitor provides four functions:
 
 The following figure illustrates the architecture of the monitoring pipeline that provides the functionality enumerated above. The 5-tuple (protocol, IP address pair and layer four port pair) extraction is performed using an extensible packet parser able to recognize VLAN packets. Further flexibility is enabled by extending the parser implementation-code as required.
 
-<p align="center">
-<img src="http://www.cl.cam.ac.uk/~ga288/images/mon.png" alt="The architecture for OSNT traffic monitoring system." > 
-</p>
+![](mon.png)
 
 A module positioned immediately after the Physical interfaces and before the receive queues timestamps incoming packets as they are received by hardware. Our design is an architecture that implicitly copes with a workload of full line-rate per port of minimum sized packets. However this will often exceed the capacity of the host-processing, storage, etc., or may contain traffic of no practical interest. To this end we implement two traffic-thinning approaches. The first of these is to utilize the 5-tuple filter implemented in the “Core Monitoring” module. Only packets that are matched to a rule are sent to the software, while all other packets are dropped. The second mechanism is to record a fixed-length part of each packet (sometimes called a snap-length) along with a hash of the dropped part. The challenge here is that if a user is interested in all packets on all interfaces it is possible to exhaust the host resources.
 
