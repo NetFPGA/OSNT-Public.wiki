@@ -11,14 +11,14 @@ OSNT implementation provides methods for scaling and coordinating multiple gener
 
 
 Before you start using OSNT, please read the **Getting Started Guide**:
-[Getting Started Guide](wiki/Getting-Started-Guide)
+[Getting Started Guide](https://github.com/NetFPGA/OSNT-Public/wiki/Getting-Started-Guide)
 
 
 ***
 
 
 * Download the lastest version of the code: [OSNT release_2.1.0](https://github.com/NetFPGA/OSNT/archive/release_2.1.0.tar.gz)
-* Check the release notes here: [Release Notes](wiki/Release-Notes)
+* Check the release notes here: [Release Notes](https://github.com/NetFPGA/OSNT-Public/wiki/Release-Notes)
 
 ***
 
@@ -27,11 +27,11 @@ Before you start using OSNT, please read the **Getting Started Guide**:
 **OSNT:**
 
 Hardware Projects:
-  * [OSNT Monitor](wiki/OSNT-Traffic-Monitor)
-  * [OSNT Generator](wiki/OSNT-Traffic-Generator)
-  * [OSNT](wiki/OSNT)
-  * [OSNT Dualspeed](wiki/OSNT_DUALSPEED)
+  * [OSNT Monitor](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-Traffic-Monitor)
+  * [OSNT Generator](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-Traffic-Generator)
+  * [OSNT](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT)
+  * [OSNT Dualspeed](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT_DUALSPEED)
 
 Provided Software:
-  * [OSNT applications](wiki/OSNT-apps)
-  * [OSNT driver](wiki/OSNT-Driver)
+  * [OSNT applications](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-apps)
+  * [OSNT driver](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-Driver)
