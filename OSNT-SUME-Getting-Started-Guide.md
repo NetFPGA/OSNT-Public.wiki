@@ -62,7 +62,7 @@ you to build the bitfile.
   3. OSNT Monitor use a TCAM so that an IP of the Xilinx TCAM needs to be
 downloaded from the Xilinx Website. Search xapp1151 at the Xilinx Website and
 put the xapp1151_Param_CAM.zip into the directory of
-[./OSNT-SUME-live/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00](https://github.com/jhhan/OSNT-SUME-live/tree/master/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00).
+[./OSNT-SUME-live/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00).
 Run `bash run_update_lib.sh` to patch the Xilinx core.
   3. Go to the ./OSNT-SUME-live/ directory and run "make"
 
