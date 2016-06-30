@@ -38,6 +38,6 @@ The first OSNT SUME release! This release contains:
 
 * For known issues please visit the following link:
 
-https://github.com/NetFPGA/OSNT-Public/issues
+https://github.com/NetFPGA/OSNT-SUME-live/issues
 
 To avoid any issues, we recommend cloning the repo to a new folder.
