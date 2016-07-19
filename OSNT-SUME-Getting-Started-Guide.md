@@ -50,7 +50,7 @@ cd ./OSNT-SUME-live
 git checkout <latest version tag>
 ```
 
-For more information about git and github in general, please consult [github help](http://help.github.com).
+The latest version tag can be found in the [OSNT-SUME Release Notes](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Release-Notes). For more information about git and github in general, please consult [github help](http://help.github.com).
 
 ## Section 3 - HW Installation
 
