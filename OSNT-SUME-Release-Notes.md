@@ -1,3 +1,7 @@
+## _OSNT SUME v1.1.0_
+
+Updated the cores and projects with the Xilinx tool of Vivao version 2016.2.
+
 ## _OSNT SUME v1.0.0_
 
 The first OSNT SUME release! This release contains:
