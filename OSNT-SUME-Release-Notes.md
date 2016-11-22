@@ -1,3 +1,7 @@
+## _OSNT SUME v1.2.0_
+
+Make it stable under anomaly condition. Updated and added the monitor pushing a small size of packets.
+
 ## _OSNT SUME v1.1.0_
 
 Updated the cores and projects with the Xilinx tool of Vivao version 2016.2.
