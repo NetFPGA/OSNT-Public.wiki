@@ -4,7 +4,7 @@ OSNT SUME has three commands to execute monitor, generator and timestamp capture
 The commands are `generator_cli.py`, `monitor_cli.py`, and `packet_timestamp_capture.py`. They are placed 
 in the directory [_util/app/gui_](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/util/app/gui).
 
-##1. OSNT SUME monitor cli : monitor_cli.py
+##1. OSNT SUME monitor_cli.py
 
 ```
 usage: monitor_cli.py [-h] [--load_filter LOAD_FILTER] [--cut_size CUT_SIZE]
@@ -17,7 +17,7 @@ optional arguments:
   --clear CLEAR   OSNT monitor clear stats and time. --clear <any value>
 ```
 
-##2. OSNT SUME generator cli : generator_cli.py
+##2. OSNT SUME generator_cli.py
 
 ```
 usage: generator_cli.py [-h] [--nf0_pcap NF0_PCAP] [--nf1_pcap NF1_PCAP]
@@ -60,7 +60,7 @@ optional arguments:
   --clear CLEAR   OSNT stop generator and clear setting.
 ```
 
-##3. OSNT SUME timestamp capture cli : packet_timestamp_capture.py
+##3. OSNT SUME packet_timestamp_capture.py
 
 ```
 usage: packet_timestamp_capture.py [-h] [--tx_ts_pos TX_TS_POS]
