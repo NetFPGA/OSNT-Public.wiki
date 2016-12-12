@@ -1,3 +1,4 @@
+# _This page is under construction. Thus, some contents in this page may not work properly._
 # OSNT SUME Command-Line-Interface.
 
 OSNT SUME has three commands to execute monitor, generator and timestamp capture in the CLI mode.
