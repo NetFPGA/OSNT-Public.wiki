@@ -1,3 +1,13 @@
+## _OSNT SUME v1.3.0_
+
+Add the command line interface for the generator, monitor, and latency measurements into the app directory, OSNT-SUME-live/util/app/gui.
+
+Update the dma module and drive same with the SUME live.
+
+Add a module for batching process to support capturing meta data at high data rate. Need to be integrated into the project.
+
+   - osnt_sume_batch_v1_00 : Batch process module.
+
 ## _OSNT SUME v1.2.0_
 
 Make it stable under anomaly condition. Updated and added the monitor pushing a small size of packets.
