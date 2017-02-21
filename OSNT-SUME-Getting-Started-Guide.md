@@ -56,7 +56,7 @@ The latest version tag can be found in the [OSNT-SUME Release Notes](https://git
 
 When you have the code in place, you will need to run a one-time installation script:
 
-  1. Make sure you have Xilinx Vivado version 2014.4 installed (or 2016.2 starting v1.2.0).
+  1. Make sure you have Xilinx Vivado version 2016.2 installed for use of the latest OSNT SUME repo. (If the Vivado is 2014.4, you have to check out the OSNT SUME repo with an old version. See the [release note](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Release-Notes).
   2. Make sure the 10G MAC is correctly licensed. You may need to run "xlicmgr" to check the status. Only "**Full**" or "**Hardware Evaluation**" will allow
 you to build the bitfile.
   3. OSNT Monitor use a TCAM so that an IP of the Xilinx TCAM needs to be
