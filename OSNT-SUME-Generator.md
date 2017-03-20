@@ -2,18 +2,18 @@
 ## IP Cores
 
   * OSNT SUME IP cores
-    * PCAP Replay Engine
+    * BRAM-Based PCAP Replay Engine
     * Inter Packet Delay
     * Rate Limiter
     * Extract Metadata
-    * 10G Interface
+    * 10G TX Interfaces
   * NetFPGA-SUME cores
     * RIFFA DMA
     * Input Arbiter
     * NIC Output Port Lookup
+  * Xilinx and Microblaze Subsystem
     * Xilinx AXI Peripheral
     * [axi_interconnect](http://www.xilinx.com/support/documentation/ip_documentation/ds768_axi_interconnect.pdf)
-  * Microblaze Subsystem
     * [MicroBlaze](http://www.xilinx.com/tools/microblaze.htm)
     * [lmb_v10](http://www.xilinx.com/support/documentation/ip_documentation/lmb_v10.pdf)
     * [lmb_bram_if_cntlr](http://www.xilinx.com/support/documentation/ip_documentation/lmb_bram_if_cntlr.pdf)
@@ -31,4 +31,4 @@ The _TX timestamp module (TS)_ is being used only in the [OSNT SUME](OSNT SUME) 
 
 ### Future work
 
-We are planning to integrate external memories into the traffic generator that will allow users to load more large number of pcap files.
+We are planning to integrate external memories (SRAM and DDR3 available on the SUME card) into the traffic generator that will allow users to load large number of PCAP traces.
