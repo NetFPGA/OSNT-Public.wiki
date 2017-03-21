@@ -23,7 +23,8 @@ OSNT-SUME Traffic Monitor GUI
 <img src="https://github.com/NetFPGA/OSNT-public/wiki/osnt-sume-monitor-gui.png" width="80%" height="80%" > 
 </p>
 
-The **cli** directory has a command-line-interface for use of the OSNT-SUME Traffic Generator and Monitor. Run `python osnt-tool-cmd.py --help` in the **cli** directory will show descriptions how to use. 
+The **cli** directory has a command-line-interface tool for use of the OSNT-SUME Traffic Generator and Monitor. Run `python osnt-tool-cmd.py --help` in the **cli** directory will show descriptions how to use.
+More detailed description for the OSNT SUME **cli** tool can be found out in the [OSNT SUME CLI](https://github.com/NetFPGA/OSNT-public/wiki/OSNT-SUME-CLI) page.
 
 The **lib** directory is used for storing C and Python function to enable User Space software interaction with the board through registers (register write, register read..). 
 
