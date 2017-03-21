@@ -18,9 +18,10 @@ OSNT SUME implementation provides methods for scaling and coordinating multiple
 generator/capture systems and supports 6.4ns timestamp resolution with clock
 drift and phase coordination maintained by a GPS input.
 
-Before you start using OSNT SUME, please read the **OSNT SUME Getting Started
-Guide**:[OSNT SUME Getting Started
-Guide](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Getting-Started-Guide)
+Before you start using OSNT SUME, please read the
+ [OSNT SUME Getting Started Guide](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Getting-Started-Guide).
+Also, users should visit the [OSNT SUME Application](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-applications)
+to know how to run the applications with the OSNT SUME Traffic Generator and Monitor implemented in FPGA.
 
 ***
 
