@@ -62,7 +62,7 @@ you to build the bitfile.
   3. OSNT Monitor use a TCAM so that an IP of the Xilinx TCAM needs to be
 downloaded from the Xilinx Website. Search xapp1151 at the Xilinx Website and
 put the xapp1151_Param_CAM.zip into the directory of
-[./OSNT-SUME-live/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/ips/osnt_sume_monitoring_output_port_lookup_v1_00).
+[./OSNT-SUME-live/lib/hw/osnt/cores/osnt_sume_monitoring_output_port_lookup_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_monitoring_output_port_lookup_v1_00).
 Run `bash run_update_lib.sh` to patch the Xilinx core.
   3. Go to the ./OSNT-SUME-live/ directory and run "make"
 
@@ -83,14 +83,14 @@ You will find the OSNT driver in OSNT-SUME-live/lib/sw/driver/osnt_sume_riffa_v1
 
 ### OSNT SUME User Space Software
 
-To compile the provided user space software you need to go to [OSNT-SUME-live/util/app/gui] (https://github.com/jhhan/OSNT-SUME-live/tree/master/util/app/gui) directory. Run "make" to compile the register read and write applications.
+To compile the provided user space software you need to go to [OSNT-SUME-live/projects/osnt/sw/host/app/gui](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/gui) directory. Run "make" to compile the register read and write applications.
 
 ## Section 5 - What to do Next!
 
-For an explanation of the organization and use of the code base, please see the [OSNT SUME Code Base Organization and Use](Code-Base-Organization-and-Use) section.
+For an explanation of the organization and use of the code base, please see the [OSNT SUME Code Base Organization and Use](https://github.com/NetFPGA/OSNT-Public/wiki/Code-Base-Organization-and-Use) section.
 
-For information on OSNT SUME Generator project, please see the [OSNT SUME Generator](OSNT-SUME-Traffic-Generator) section.
+For information on OSNT SUME Generator project, please see the [OSNT SUME Generator](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Generator) section.
 
-For information on OSNT SUME Monitor project, please see the [OSNT SUME Monitor](OSNT-SUME-Traffic-Monitor) section.
+For information on OSNT SUME Monitor project, please see the [OSNT SUME Monitor](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Monitor) section.
 
 And for all information on the platform, please browse the [NetFPGA-SUME Website](http://netfpga.org/10G_specs.html).
