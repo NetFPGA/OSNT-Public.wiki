@@ -1,3 +1,7 @@
+## _OSNT SUME v1.4.0_
+
+Updated the hierarchy of the repository of the libraries and applications.
+
 ## _OSNT SUME v1.3.1_
 
 Added a pcap file generator for the test. Sorted out the archive of the app directory by separating gui, cli, and scripts for the OSNT SUME test suite. Check it out [the app directory](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/util/app).
