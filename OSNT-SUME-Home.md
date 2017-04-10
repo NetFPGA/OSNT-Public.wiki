@@ -35,6 +35,9 @@ Notes](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Release-Notes)
 
 **OSNT:**
 
-Hardware Projects:
+Hardware Components:
   * [OSNT SUME Monitor](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Monitor)
   * [OSNT SUME Generator](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Generator)
+
+Software Applications:
+  * [OSNT SUME Applications](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-applications)  
