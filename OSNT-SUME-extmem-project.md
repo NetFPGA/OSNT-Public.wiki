@@ -1,4 +1,8 @@
-This is a description for the [OSNT External-Memory based Generator](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem)(OSNT-EXTMEM) project. 
+This is a description for the [OSNT External-Memory based
+Generator](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem)(OSNT-EXTMEM)
+project exploiting the external memories for the pcap replay engine to load a
+large size of traces. The OSNT-EXTMEM project consists of a traffic generator
+and monitor part. There is no change in the traffic monitor.
 
 ## IP Cores
 
@@ -32,15 +36,35 @@ This is a description for the [OSNT External-Memory based Generator](https://git
 <img src="extmem-generator.png" width="80%" height="80%" > 
 </p>
 
-The OSNT-EXTMEM project consists of a traffic generator and monitor part. There is no change in the traffic monitor.
-The OSNT SUME traffic generator generates packets according to pre-loaded PCAP
-traces. Currently, the system is designed based Xilinx embedded BRAM cores. The
-maximum trace dimension allowed strictly depends on the size of BRAM resources
-available on the FPGA. The system actually consists of four functional units:
-The Arbiter selects packets and forwards them at their departure time. The
-Delay Module (DM) and Rate Limiter (RL) control delay and rate for each flow.
-Finally, the packet is passed to the 10GbE Inteface which transmits it onto the
-wire.
+To build the bit file for the OSNT-EXTMEM project, go to [the project
+directory](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem)
+and then run "make". If it is succeeded, the bit file, osnt-extmem.bit, can be
+found in [the bitfile
+directory](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem),
+which is created after completion of the build. Make sure every steps done in
+the [OSNT SUME getting Started
+Guide](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-Getting-Started-Guide).
 
-The _TX timestamp module (TS)_ is being used only in the [OSNT SUME](OSNT SUME)
-project (where also the RX Timestamp feature is enabled).
+The figure shows the traffic generator implemented with the external memory
+controllers for QDR and DDR3 memories.  The size of each QDR is 75Mbits so that
+it can store a pcap file of about 9Mbytes. The size of DDR3 memories is
+4Gbytes.  The QDR A and C memories are mapped to the nf0 and nf1 interfaces,
+respectively. The DDR3 A and B memories are mapped to the nf2 and nf3
+interfaces, respectively, as well. Therefore, if a user want to load a large
+size of pcap files for the traffic generation, the nf2 and nf3 interfaces are
+suitable. The way of loading the pcap file is the same with the previous way
+using GUI and CLI. However, it is recommended to use the CLI if a large pcap
+needs to be loaded.
+
+Below is some information how long it takes to load the pcap file into the QDR and DDR3 memories.
+
+- DDR3  
+      - 1Gbytes ~28Min.
+      - 100Mbytes ~3Min.
+      - 10Mbytes ~21Sec.
+      - 1Mbytes ~6Sec.
+
+- QDR 
+      - 1Mbytes ~6Sec.
+
+
