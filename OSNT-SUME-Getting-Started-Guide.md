@@ -83,7 +83,7 @@ You will find the OSNT driver in OSNT-SUME-live/lib/sw/driver/osnt_sume_riffa_v1
 
 ### OSNT SUME User Space Software
 
-To compile the provided user space software you need to go to [OSNT-SUME-live/projects/osnt/sw/host/app/gui](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/gui) directory. Run "make" to compile the register read and write applications.
+To compile the provided user space software you need to go to [OSNT-SUME-live/projects/osnt/sw/host/app](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app) directory. Run "make" to compile the register read and write applications.
 
 ## Section 5 - What to do Next!
 
