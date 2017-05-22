@@ -1,3 +1,13 @@
+## _OSNT SUME v1.5.0_
+
+* Added a project based on the external memory controller - [OSNT-EXTMEM](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem).
+* OSNT SUME Aded IP cores
+      - [osnt_sume_extmem_pcap_replay_engine_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_extmem_pcap_replay_engine_v1_00)  : External memory based pcap replay engine 
+      - [osnt_sume_qdrA_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_qdrA_v1_00): QDR-A memory controller
+      - [osnt_sume_qdrC_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_qdrC_v1_00): QDR-C memory controller
+      - [osnt_sume_ddr3A_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_ddr3A_v1_00): DDR3-A memory controller
+      - [osnt_sume_ddr3B_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_ddr3B_v1_00): DDR3-B memory controller
+
 ## _OSNT SUME v1.4.0_
 
 Updated the hierarchy of the repository of the libraries and applications.
@@ -29,7 +39,7 @@ Updated the cores and projects with the Xilinx tool of Vivao version 2016.2.
 The first OSNT SUME release! This release contains:
 
 * Projects
-    - OSNT SUME integrating generator and monitor
+   - OSNT SUME integrating generator and monitor
 
 * OSNT SUME Standard Cores
    - osnt_sume_axi_sim_transactor_v1_00 : drives a Slave AXI-Lite for register read and write
