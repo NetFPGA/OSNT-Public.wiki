@@ -58,13 +58,13 @@ needs to be loaded.
 
 Below is some information how long it takes to load the pcap file into the QDR and DDR3 memories.
 
-- DDR3  
-      - 1Gbytes ~28Min.
-      - 100Mbytes ~3Min.
-      - 10Mbytes ~21Sec.
-      - 1Mbytes ~6Sec.
+* DDR3
+    * 1Gbytes ~28Min.
+    * 100Mbytes ~3Min.
+    * 10Mbytes ~21Sec.
+    * 1Mbytes ~6Sec.
 
-- QDR 
-      - 1Mbytes ~6Sec.
+* QDR 
+    * 1Mbytes ~6Sec.
 
 
