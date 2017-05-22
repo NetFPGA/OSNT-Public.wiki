@@ -53,7 +53,7 @@ respectively. The DDR3 A and B memories are mapped to the nf2 and nf3
 interfaces, respectively, as well. Therefore, if a user want to load a large
 size of pcap files for the traffic generation, the nf2 and nf3 interfaces are
 suitable. The way of loading the pcap file is the same with the previous way
-using GUI and CLI. However, it is recommended to use the CLI if a large pcap
+using [GUI](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-applications) and [CLI](https://github.com/NetFPGA/OSNT-Public/wiki/OSNT-SUME-CLI). However, we recommend to use the CLI if a large pcap
 needs to be loaded.
 
 Below is some information how long it takes to load the pcap file into the QDR and DDR3 memories.
