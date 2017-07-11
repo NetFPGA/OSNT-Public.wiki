@@ -1,3 +1,12 @@
+## _OSNT SUME v1.6.0_
+
+Added a function to load a PCAP file with the timestamp in the file. List of updated cores and files.
+   - [osnt_sume_extmem_pcap_replay_engine_v1_00](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/lib/hw/osnt/cores/osnt_sume_extmem_pcap_replay_engine_v1_00)
+   - [generator.py](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/lib)
+   - [generator_cli_lib.py](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/lib)
+   - [osnt-tool-cmd.py](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/cli)
+   - [gen_pcap_pkts.py](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt/sw/host/app/tools)
+
 ## _OSNT SUME v1.5.0_
 
 Added a project based on the external memory controller - [OSNT-EXTMEM](https://github.com/NetFPGA/OSNT-SUME-live/tree/master/projects/osnt-extmem).
