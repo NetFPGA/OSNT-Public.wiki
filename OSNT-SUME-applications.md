@@ -13,7 +13,7 @@ The GUIs are built with functions provided in monitor.py and generator.py, which
 OSNT-SUME Traffic Generator GUI
 
 <p align="left">
-<img src="https://github.com/NetFPGA/OSNT-public/wiki/osnt-sume-generator-gui.png" width="80%" height="80%" > 
+<img src="https://github.com/NetFPGA/OSNT-public/wiki/osnt-sume-generator-gui-new.png" width="80%" height="80%" > 
 </p>
 
 

@@ -1,3 +1,7 @@
+## _OSNT SUME v1.7.0_
+
+Updated the cores and tcl scripts for Xilinx Vivado 2016.4. Therefore, the tag version of the OSNT SUME repo works only for the Xilinx Vivado 2016.4.
+
 ## _OSNT SUME v1.6.0_
 
 Added a function to load a PCAP file with the timestamp in the file. List of updated cores and files.
