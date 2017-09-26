@@ -3,15 +3,7 @@
 ## Welcome to OSNT SUME Home! 
 
 The Open Source Network Tester (OSNT) is a fully open-source traffic generator
-and capture system and is available on the [NetFPGA-SUME platform](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki) as well. On
-
-
-
-
-
-
-
-the NetFPGA-SUME platform with Xilinx Virtex 7, the OSNT generator and capture
+and capture system and is available on the [NetFPGA-SUME platform](https://github.com/NetFPGA/NetFPGA-SUME-public/wiki) as well. On the NetFPGA-SUME platform with Xilinx Virtex 7, the OSNT generator and capture
 can be integrated into one stable bit file for the FPGA implemenation. OSNT
 SUME has almost the same functions with the legacy OSNT on the NetFPGA-10G
 platform, but we are improving the OSNT on the NetFPGA-SUME platform to add
