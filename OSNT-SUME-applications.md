@@ -25,6 +25,10 @@ OSNT-SUME Traffic Monitor GUI
 <img src="https://github.com/NetFPGA/OSNT-public/wiki/osnt-sume-monitor-gui.png" width="80%" height="80%" > 
 </p>
 
+OSNT-SUME HTML Generator and Monitor GUI
+This is a web interface with which packets can be generated and captured remotely, say in a data center environment. Quick start guide is here [https://github.com/NetFPGA/OSNT-SUME-live/blob/master/projects/osnt/sw/host/app/html%20gui/README.md] and detailed usage instructions are here[https://github.com/NetFPGA/OSNT-SUME-live/blob/master/projects/osnt/sw/host/app/html%20gui/USAGE.md].
+
+
 The **cli** directory has a command-line-interface tool for use of the OSNT-SUME Traffic Generator and Monitor. Run `python osnt-tool-cmd.py --help` in the **cli** directory will show descriptions how to use.
 More detailed description for the OSNT SUME **cli** tool can be found out in the [OSNT SUME CLI](https://github.com/NetFPGA/OSNT-public/wiki/OSNT-SUME-CLI) page.
 
