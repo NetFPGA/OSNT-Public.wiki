@@ -3,11 +3,13 @@ has been organized primarily into five folders:
 
       app ---- cli
             +- gui
+            +- html-lib
             +- lib
             +- sample_traces  
             +- tools
 
 The **gui** directory stores the python GUIs for both OSNT-SUME Traffic Monitor and OSNT-SUME Traffic Generator.
+The **html-gui** directory stores the python GUIs for both OSNT-SUME Traffic Monitor and OSNT-SUME Traffic Generator.
 The GUIs are built with functions provided in monitor.py and generator.py, which are used to operate the monitor and generator through the register reading and writing. Before running the GUI and other applications, you must run `make` in the **app** directory to compile the applications for the register reading and writing. 
 
 OSNT-SUME Traffic Generator GUI
