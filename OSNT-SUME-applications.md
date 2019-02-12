@@ -3,7 +3,7 @@ has been organized primarily into five folders:
 
       app ---- cli
             +- gui
-            +- html-lib
+            +- html-gui
             +- lib
             +- sample_traces  
             +- tools
